@@ -34,7 +34,7 @@ configurations for each stage of the paper.
 
 ## Installation
 
-Python 3.9 or newer is required. Install PyTorch for your platform first
+Python 3.9 or newer is required. Install PyTorch (below 2.16) for your platform first
 (see [pytorch.org](https://pytorch.org/get-started/locally/)), then:
 
 ```bash

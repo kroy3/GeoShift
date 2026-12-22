@@ -1,6 +1,6 @@
 # Runtime dependencies. Install PyTorch first for your CUDA version
 # (https://pytorch.org/get-started/locally/), then: pip install -e .
-torch>=2.0
+torch>=2.0,<2.16  # PyTorch Geometric 2.8.1 fails to import with 2.16
 torch_geometric>=2.3
 numpy>=1.23
 h5py>=3.8
